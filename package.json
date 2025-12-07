@@ -1,0 +1,8 @@
+{
+  "name": "truestate-retail-sales-root",
+  "private": true,
+  "scripts": {
+    "start:backend": "cd backend && npm run dev",
+    "start:frontend": "cd frontend && npm run dev"
+  }
+}
